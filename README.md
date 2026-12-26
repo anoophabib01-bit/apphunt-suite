@@ -110,13 +110,14 @@ The key difference is the **AI's job**:
 
 ## Deployment Status
 
-| App | Platform | URL | Status |
-|---|---|---|---|
-| Taskflow AI | Railway | https://taskflow-ai-production-aea695e7.up.railway.app | ✅ Live |
-| SubscriptionGuard | — | — | 🚧 Not deployed |
-| Repostr | — | — | 🚧 Not deployed |
-| Reconcilr | — | — | 🚧 Not deployed |
+| App | Platform | URL | Project ID | Region | Status |
+|---|---|---|---|---|---|
+| **Taskflow AI** | Railway | https://taskflow-ai-production-aea695e7.up.railway.app | `e4b49014` | sfo | ✅ Online |
+| **SubscriptionGuard** | — | — | — | — | 🚧 Not deployed |
+| **Repostr** | — | — | — | — | 🚧 Not deployed |
+| **Reconcilr** | — | — | — | — | 🚧 Not deployed |
 
+> **Taskflow AI deployment details:** See the [apphunt-taskflow README](https://github.com/anoophabib01-bit/apphunt-taskflow#railway-deployment) for full Railway config (project ID, service ID, domain, env vars, deployment commands).
 ---
 
 ## Reproducibility Checklist
