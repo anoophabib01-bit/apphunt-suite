@@ -21,10 +21,13 @@
 
 If you're an AI agent (or human) picking up a project:
 
-1. **Read the plan** in `plans/<AppName>.md` — it has the full vision, architecture, file structure, MVP features, and week-by-week build plan.
-2. **Clone the repo** from the table above — each repo is self-contained and runnable.
-3. **Read the repo's README** for setup instructions specific to that app.
-4. **Check `research/`** for Product Hunt strategy notes, competitor analysis, and market data.
+1. **Clone just the app repo** — `git clone https://github.com/anoophabib01-bit/apphunt-<appname>.git`
+2. **Read the app's `AGENTS.md`** — it has the handoff context: what's built, what's missing, key decisions
+3. **Read the plan** in `plans/<AppName>.md` — full vision, architecture, file structure, MVP features, week-by-week timeline
+4. **Read the repo's README** for setup instructions, env vars, and architecture
+5. **Check `research/`** for Product Hunt strategy notes, competitor analysis, and market data
+
+> **Tip:** The suite repo is reference only — it has no runnable code. Clone an individual app repo to start building.
 
 ---
 
